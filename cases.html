@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кейси — VECTRA LOGISTICS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="cases">
+  <div id="site-header"></div>
+  <script src="i18n.js"></script>
+  <script src="layout.js"></script>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div>
+          <nav class="breadcrumbs" aria-label="Навігація"><a href="index.html">Головна</a> / <span>Кейси</span></nav>
+          <h1>Виконані кейси</h1>
+          <p>Реальні задачі, з якими до нас звертаються виробничі та торгові компанії.</p>
+        </div>
+        <div class="page-hero__icon"><span data-icon="briefcase" data-size="56"></span></div>
+      </div>
+    </section>
+
+    <!-- ЗАГЛУШКА: кейси 4–9 придумані як приклад. Замініть їх реальними перевезеннями
+         (з дозволу клієнтів) або видаліть. Цифри в кейсах 1–3 теж варто звірити. -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="case-filters">
+          <div class="case-filters__row">
+            <span class="case-filters__label">Транспорт</span>
+            <div class="tabs" data-case-filter="transport">
+              <button class="tab active" type="button" data-filter="all">Усі</button>
+              <button class="tab" type="button" data-filter="auto">Авто</button>
+              <button class="tab" type="button" data-filter="reefer">Рефрижератор</button>
+              <button class="tab" type="button" data-filter="sea">Море</button>
+              <button class="tab" type="button" data-filter="rail">Залізниця</button>
+              <button class="tab" type="button" data-filter="air">Авіа</button>
+            </div>
+          </div>
+          <div class="case-filters__row">
+            <span class="case-filters__label">Галузь</span>
+            <div class="tabs" data-case-filter="industry">
+              <button class="tab active" type="button" data-filter="all">Усі</button>
+              <button class="tab" type="button" data-filter="industrial">Промислове обладнання</button>
+              <button class="tab" type="button" data-filter="food">FMCG і продукти</button>
+              <button class="tab" type="button" data-filter="retail">E-commerce і рітейл</button>
+              <button class="tab" type="button" data-filter="pharma">Фарма і медицина</button>
+              <button class="tab" type="button" data-filter="auto-parts">Автокомпоненти</button>
+              <button class="tab" type="button" data-filter="construction">Будматеріали і меблі</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cases-grid" id="casesGrid">
+          <article class="case-card reveal" data-transport="auto" data-industry="industrial">
+            <div class="case-card__route"><span data-icon="truck"></span> Штутгарт → Київ</div>
+            <div class="case-card__body">
+              <span class="case-card__industry">Промислове обладнання</span>
+              <h3>Доставка виробничої лінії вагою 38 тонн двома тралами</h3>
+              <p>Оформили спецдозволи на негабарит у 3 країнах, організували завантаження краном і митне очищення одним кодом обладнання.</p>
+              <div class="case-card__stats">
+                <div><span>Строк</span><strong>11 днів</strong></div>
+                <div><span>Вага</span><strong>38 400 кг</strong></div>
+                <div><span>Економія</span><strong>€3 200</strong></div>
+              </div>
+            </div>
+          </article>
+          <article class="case-card reveal" data-transport="reefer" data-industry="food">
+            <div class="case-card__route"><span data-icon="snow"></span> Валенсія → Одеса</div>
+            <div class="case-card__body">
+              <span class="case-card__industry">FMCG і продукти</span>
+              <h3>Регулярні поставки охолодженої продукції при +2°C</h3>
+              <p>Виділили 4 рефрижератори з онлайн-контролем температури. Проходження кордону зеленим коридором без простоїв.</p>
+              <div class="case-card__stats">
+                <div><span>Строк</span><strong>6 днів</strong></div>
+                <div><span>Рейсів</span><strong>24 на квартал</strong></div>
+                <div><span>Брак</span><strong>0%</strong></div>
+              </div>
+            </div>
+          </article>
+          <article class="case-card reveal" data-transport="sea" data-industry="retail">
+            <div class="case-card__route"><span data-icon="ship"></span> Нінбо → Гданськ → Львів</div>
+            <div class="case-card__body">
+              <span class="case-card__industry">E-commerce і рітейл</span>
+              <h3>Мультимодальна доставка 40' HC контейнера з електронікою</h3>
+              <p>Забрали товар у 3 постачальників у Китаї, консолідували в Нінбо, перевантажили на авто в порту Гданська і привезли на склад клієнта.</p>
+              <div class="case-card__stats">
+                <div><span>Строк</span><strong>34 дні</strong></div>
+                <div><span>Об’єм</span><strong>64 м³</strong></div>
+                <div><span>Статус</span><strong>Вчасно</strong></div>
+              </div>
+            </div>
+          </article>
+          <article class="case-card reveal" data-transport="auto" data-industry="auto-parts">
+            <div class="case-card__route"><span data-icon="truck"></span> Гамбург → Київ</div>
+            <div class="case-card__body">
+              <span class="case-card__industry">Автокомпоненти</span>
+              <h3>Щотижневі збірні поставки автокомпонентів через склад у Прушкуві</h3>
+              <p>Збираємо партії від 9 постачальників у Німеччині й Чехії, консолідуємо на терміналі А4 і веземо однією машиною з єдиним пакетом документів.</p>
+              <div class="case-card__stats">
+                <div><span>Строк</span><strong>8 днів</strong></div>
+                <div><span>Партій</span><strong>52 на рік</strong></div>
+                <div><span>Економія</span><strong>18%</strong></div>
+              </div>
+            </div>
+          </article>
+          <article class="case-card reveal" data-transport="rail" data-industry="retail">
+            <div class="case-card__route"><span data-icon="train"></span> Сіань → Київ</div>
+            <div class="case-card__body">
+              <span class="case-card__industry">E-commerce і рітейл</span>
+              <h3>Залізничний контейнер замість морського фрахту</h3>
+              <p>Перевели поставки побутових товарів із моря на залізницю через Казахстан і Польщу. Товар потрапляє на полиці до сезону.</p>
+              <div class="case-card__stats">
+                <div><span>Строк</span><strong>22 дні</strong></div>
+                <div><span>Об’єм</span><strong>67 м³</strong></div>
+                <div><span>Виграш</span><strong>12 днів</strong></div>
+              </div>
+            </div>
+          </article>
+          <article class="case-card reveal" data-transport="air" data-industry="pharma">
+            <div class="case-card__route"><span data-icon="plane"></span> Франкфурт → Київ</div>
+            <div class="case-card__body">
+              <span class="case-card__industry">Фарма і медицина</span>
+              <h3>Термочутливі ліки: авіа до Варшави і рефрижератор до складу</h3>
+              <p>Ланцюг холоду +2…+8°C без розривів: термобокси в літаку, передача рефрижератору в аеропорту і терморегістратор на всьому шляху.</p>
+              <div class="case-card__stats">
+                <div><span>Строк</span><strong>3 дні</strong></div>
+                <div><span>Вага</span><strong>640 кг</strong></div>
+                <div><span>Режим</span><strong>+2…+8°C</strong></div>
+              </div>
+            </div>
+          </article>
+          <article class="case-card reveal" data-transport="auto" data-industry="construction">
+            <div class="case-card__route"><span data-icon="truck"></span> Стамбул → Дніпро</div>
+            <div class="case-card__body">
+              <span class="case-card__industry">Будматеріали і меблі</span>
+              <h3>Плитка й сантехніка: 3 фури на тиждень у сезон</h3>
+              <p>Запланували графік завантажень на заводах, підготували документи до прибуття машин на кордон і розмитнили вантаж у Дніпрі.</p>
+              <div class="case-card__stats">
+                <div><span>Строк</span><strong>6 днів</strong></div>
+                <div><span>Рейсів</span><strong>36 за сезон</strong></div>
+                <div><span>Пошкоджень</span><strong>0</strong></div>
+              </div>
+            </div>
+          </article>
+          <article class="case-card reveal" data-transport="reefer" data-industry="food">
+            <div class="case-card__route"><span data-icon="snow"></span> Мілан → Львів</div>
+            <div class="case-card__body">
+              <span class="case-card__industry">FMCG і продукти</span>
+              <h3>Сири та м’ясні делікатеси збірним рефрижератором</h3>
+              <p>Об’єднали вантажі 7 італійських постачальників в одну машину при +4°C. Ветеринарні сертифікати перевірили до виїзду.</p>
+              <div class="case-card__stats">
+                <div><span>Строк</span><strong>5 днів</strong></div>
+                <div><span>Постачальників</span><strong>7</strong></div>
+                <div><span>Брак</span><strong>0%</strong></div>
+              </div>
+            </div>
+          </article>
+          <article class="case-card reveal" data-transport="air" data-industry="retail">
+            <div class="case-card__route"><span data-icon="plane"></span> Шеньчжень → Київ</div>
+            <div class="case-card__body">
+              <span class="case-card__industry">E-commerce і рітейл</span>
+              <h3>Термінова партія гаджетів до сезону розпродажів</h3>
+              <p>Літак до Варшави, митне очищення в ЄС під T1 і доставка фурою на склад маркетплейсу за 6 днів від забору в Китаї.</p>
+              <div class="case-card__stats">
+                <div><span>Строк</span><strong>6 днів</strong></div>
+                <div><span>Вага</span><strong>1 850 кг</strong></div>
+                <div><span>Формат</span><strong>Від дверей</strong></div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="cases-empty" id="casesEmpty" hidden>
+          <p>Кейсів за цими фільтрами поки немає. Розкажіть про свою задачу, і ми запропонуємо рішення.</p>
+          <button class="btn btn--outline btn--sm" type="button" id="casesReset">Скинути фільтри</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="app.js"></script>
+</body>
+</html>

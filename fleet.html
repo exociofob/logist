@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Автопарк і склади — VECTRA LOGISTICS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="fleet">
+  <div id="site-header"></div>
+  <script src="i18n.js"></script>
+  <script src="layout.js"></script>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div>
+          <nav class="breadcrumbs" aria-label="Навігація"><a href="index.html">Головна</a> / <span>Автопарк</span></nav>
+          <h1>Власний автопарк і склади</h1>
+          <p>Працюємо без ланцюжка посередників — уся техніка власна та на супутниковому моніторингу.</p>
+        </div>
+        <div class="page-hero__icon"><span data-icon="truck" data-size="56"></span></div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="fleet-grid">
+          <div class="fleet-card reveal">
+            <div class="fleet-card__header">
+              <span class="icon-box"><span data-icon="truck"></span></span>
+              <span class="fleet-card__count">32 машини</span>
+            </div>
+            <h3>Євротент 92 м³ (Євро-6)</h3>
+            <p>Усі види завантаження: верхнє, бічне, заднє. Підходить для палетних і промислових вантажів.</p>
+            <ul class="specs">
+              <li><span>Вантажопідйомність</span><strong>до 22 000 кг</strong></li>
+              <li><span>Габарити (Д×Ш×В)</span><strong>13.6 × 2.48 × 2.75 м</strong></li>
+              <li><span>Місткість</span><strong>33 європалети</strong></li>
+            </ul>
+          </div>
+
+          <div class="fleet-card reveal">
+            <div class="fleet-card__header">
+              <span class="icon-box"><span data-icon="snow"></span></span>
+              <span class="fleet-card__count">10 машин</span>
+            </div>
+            <h3>Рефрижератор 86 м³</h3>
+            <p>Установки Thermo King з терморегістраторами. Санітарні паспорти та допуск до перевезення фарми та продуктів.</p>
+            <ul class="specs">
+              <li><span>Температурний режим</span><strong>від −25°C до +25°C</strong></li>
+              <li><span>Габарити (Д×Ш×В)</span><strong>13.4 × 2.46 × 2.65 м</strong></li>
+              <li><span>Місткість</span><strong>33 європалети</strong></li>
+            </ul>
+          </div>
+
+          <div class="fleet-card reveal">
+            <div class="fleet-card__header">
+              <span class="icon-box"><span data-icon="box"></span></span>
+              <span class="fleet-card__count">6 машин</span>
+            </div>
+            <h3>Автопоїзд (зчіпка) 120 м³</h3>
+            <p>Для об’ємних і легких вантажів: утеплювачі, пакування, меблі, текстиль, автокомпоненти.</p>
+            <ul class="specs">
+              <li><span>Вантажопідйомність</span><strong>до 20 000 кг</strong></li>
+              <li><span>Габарити (Д×Ш×В)</span><strong>7.7 + 7.7 × 2.48 × 3.0 м</strong></li>
+              <li><span>Місткість</span><strong>38 європалет</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Склади та термінали</h2>
+            <p>Консолідація, зберігання та перевантаження вантажів</p>
+          </div>
+        </div>
+        <div class="split">
+          <div class="wide-card reveal">
+            <span class="icon-box icon-box--navy"><span data-icon="warehouse"></span></span>
+            <div>
+              <h3>Прушкув (Варшава), термінал А4</h3>
+              <p>Склад консолідації в ЄС: приймання збірних вантажів, зберігання до відправлення та щотижневий виїзд машин.</p>
+            </div>
+          </div>
+          <div class="wide-card reveal">
+            <span class="icon-box icon-box--navy"><span data-icon="pin"></span></span>
+            <div>
+              <h3>Одеса, вул. Приморська, 42</h3>
+              <p>Офіс, диспетчерська 24/7 та митно-брокерський відділ поруч із портом.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ФОТО
+         ЗАГЛУШКА: покладіть реальні фото у папку img/photos/ під іменами з атрибутів src
+         (JPG, бажано 1600×1200, до 400 КБ). Поки фото немає, замість нього показано іконку. -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Фото техніки, складу та офісу</h2>
+            <p>Так виглядають наші машини, термінал у Прушкуві та офіс в Одесі</p>
+          </div>
+          <div class="tabs" data-filter-group="photos">
+            <button class="tab active" type="button" data-filter="all">Усі</button>
+            <button class="tab" type="button" data-filter="fleet">Техніка</button>
+            <button class="tab" type="button" data-filter="warehouse">Склад</button>
+            <button class="tab" type="button" data-filter="office">Офіс</button>
+          </div>
+        </div>
+        <div class="gallery" id="photoGallery">
+          <figure class="photo reveal" data-category="fleet">
+            <span class="photo__ph" data-icon="truck" data-size="40"></span>
+            <img src="img/photos/fleet-eurotent.jpg" alt="Євротент Євро-6 на завантаженні" loading="lazy" />
+            <figcaption>Євротент Євро-6 на завантаженні</figcaption>
+          </figure>
+          <figure class="photo reveal" data-category="fleet">
+            <span class="photo__ph" data-icon="snow" data-size="40"></span>
+            <img src="img/photos/fleet-reefer.jpg" alt="Рефрижератор з установкою Thermo King" loading="lazy" />
+            <figcaption>Рефрижератор з установкою Thermo King</figcaption>
+          </figure>
+          <figure class="photo reveal" data-category="fleet">
+            <span class="photo__ph" data-icon="box" data-size="40"></span>
+            <img src="img/photos/fleet-roadtrain.jpg" alt="Автопоїзд 120 м³" loading="lazy" />
+            <figcaption>Автопоїзд 120 м³</figcaption>
+          </figure>
+          <figure class="photo reveal" data-category="warehouse">
+            <span class="photo__ph" data-icon="warehouse" data-size="40"></span>
+            <img src="img/photos/warehouse-pruszkow.jpg" alt="Термінал А4 у Прушкуві" loading="lazy" />
+            <figcaption>Термінал А4 у Прушкуві</figcaption>
+          </figure>
+          <figure class="photo reveal" data-category="warehouse">
+            <span class="photo__ph" data-icon="box" data-size="40"></span>
+            <img src="img/photos/warehouse-racks.jpg" alt="Стелажне зберігання палет" loading="lazy" />
+            <figcaption>Стелажне зберігання палет</figcaption>
+          </figure>
+          <figure class="photo reveal" data-category="warehouse">
+            <span class="photo__ph" data-icon="truck" data-size="40"></span>
+            <img src="img/photos/warehouse-dock.jpg" alt="Рампи для завантаження фур" loading="lazy" />
+            <figcaption>Рампи для завантаження фур</figcaption>
+          </figure>
+          <figure class="photo reveal" data-category="office">
+            <span class="photo__ph" data-icon="building" data-size="40"></span>
+            <img src="img/photos/office-odesa.jpg" alt="Офіс в Одесі, БЦ «Портовий»" loading="lazy" />
+            <figcaption>Офіс в Одесі, БЦ «Портовий»</figcaption>
+          </figure>
+          <figure class="photo reveal" data-category="office">
+            <span class="photo__ph" data-icon="clock" data-size="40"></span>
+            <img src="img/photos/office-dispatch.jpg" alt="Диспетчерська 24/7" loading="lazy" />
+            <figcaption>Диспетчерська 24/7</figcaption>
+          </figure>
+          <figure class="photo reveal" data-category="office">
+            <span class="photo__ph" data-icon="doc" data-size="40"></span>
+            <img src="img/photos/office-customs.jpg" alt="Митно-брокерський відділ" loading="lazy" />
+            <figcaption>Митно-брокерський відділ</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="app.js"></script>
+</body>
+</html>

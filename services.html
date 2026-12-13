@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Послуги — VECTRA LOGISTICS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="services">
+  <div id="site-header"></div>
+  <script src="i18n.js"></script>
+  <script src="layout.js"></script>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div>
+          <nav class="breadcrumbs" aria-label="Навігація"><a href="index.html">Головна</a> / <span>Послуги</span></nav>
+          <h1>Послуги та формати перевезень</h1>
+          <p>Автомобільні, морські, залізничні та авіаперевезення, збірні лінії та митне оформлення — в одному договорі.</p>
+        </div>
+        <div class="page-hero__icon"><span data-icon="layers" data-size="56"></span></div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Оберіть формат</h2>
+            <p>Відфільтруйте за категорією, щоб переглянути доступні рішення</p>
+          </div>
+          <div class="tabs" id="serviceTabs">
+            <button class="tab active" data-filter="all">Усі послуги</button>
+            <button class="tab" data-filter="transport">За транспортом</button>
+            <button class="tab" data-filter="cargo">За типом вантажу</button>
+            <button class="tab" data-filter="extra">ЗЕД і склад</button>
+          </div>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <article class="service-card reveal" data-category="transport">
+            <div class="service-card__top">
+              <span class="icon-box"><span data-icon="truck"></span></span>
+              <span class="service-card__tag">Автоперевезення</span>
+            </div>
+            <h3>Єврофури 82–120 м³</h3>
+            <p>Регулярні рейси з Польщі, Німеччини, Італії, країн Балтії та Туреччини.</p>
+            <ul>
+              <li>Тенти, зчіпки, мега-трейлери</li>
+              <li>Верхнє, бічне та заднє завантаження</li>
+              <li>GPS-трекінг у реальному часі</li>
+            </ul>
+            <div class="service-card__foot">
+              <span class="service-card__meta">від 5 днів • до 22 т</span>
+              <a href="calculator.html?route=eu-ua" class="link-arrow">Розрахувати <span data-icon="arrow" data-size="16"></span></a>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-category="transport">
+            <div class="service-card__top">
+              <span class="icon-box"><span data-icon="ship"></span></span>
+              <span class="service-card__tag">Море і залізниця</span>
+            </div>
+            <h3>Контейнерні перевезення (FCL / LCL)</h3>
+            <p>Доставка 20' і 40' HC контейнерів з Китаю, Індії, США та Кореї.</p>
+            <ul>
+              <li>Порти Гданськ, Констанца та Одеса</li>
+              <li>Залізничний сервіс з Китаю через Польщу</li>
+              <li>Консолідація від кількох постачальників</li>
+            </ul>
+            <div class="service-card__foot">
+              <span class="service-card__meta">від 28 днів • від 1 палети</span>
+              <a href="calculator.html?route=cn-ua-sea" class="link-arrow">Розрахувати <span data-icon="arrow" data-size="16"></span></a>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-category="transport">
+            <div class="service-card__top">
+              <span class="icon-box"><span data-icon="plane"></span></span>
+              <span class="service-card__tag">Авіадоставка</span>
+            </div>
+            <h3>Термінові авіавантажі</h3>
+            <p>Експрес-доставка з будь-якої точки світу, коли строки важливіші за вартість.</p>
+            <ul>
+              <li>Електроніка та запчастини</li>
+              <li>Зразки та дорогі товари</li>
+              <li>Забір вантажу в постачальника</li>
+            </ul>
+            <div class="service-card__foot">
+              <span class="service-card__meta">3–6 днів • від 30 кг</span>
+              <a href="calculator.html?route=world-air" class="link-arrow">Розрахувати <span data-icon="arrow" data-size="16"></span></a>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-category="cargo">
+            <div class="service-card__top">
+              <span class="icon-box"><span data-icon="box"></span></span>
+              <span class="service-card__tag">Збірні вантажі</span>
+            </div>
+            <h3>Збірні лінії (LTL)</h3>
+            <p>Консолідація малих партій на складах у Варшаві та Вільнюсі.</p>
+            <ul>
+              <li>Щотижневий виїзд машин</li>
+              <li>Платите лише за свій обсяг</li>
+              <li>Зберігання до відправлення</li>
+            </ul>
+            <div class="service-card__foot">
+              <span class="service-card__meta">від 100 кг • виїзд щоп’ятниці</span>
+              <a href="calculator.html?route=eu-ua" class="link-arrow">Розрахувати <span data-icon="arrow" data-size="16"></span></a>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-category="cargo">
+            <div class="service-card__top">
+              <span class="icon-box"><span data-icon="snow"></span></span>
+              <span class="service-card__tag">Спецрежим</span>
+            </div>
+            <h3>Рефрижераторні та ADR вантажі</h3>
+            <p>Температурні та небезпечні вантажі з повним контролем у дорозі.</p>
+            <ul>
+              <li>Від −25°C до +25°C з терморегістраторами</li>
+              <li>Небезпечні вантажі класів 2–9</li>
+              <li>GPS-контроль температури</li>
+            </ul>
+            <div class="service-card__foot">
+              <span class="service-card__meta">Сертифікат ADR</span>
+              <a href="calculator.html" class="link-arrow">Розрахувати <span data-icon="arrow" data-size="16"></span></a>
+            </div>
+          </article>
+
+          <article class="service-card reveal" data-category="extra">
+            <div class="service-card__top">
+              <span class="icon-box"><span data-icon="doc"></span></span>
+              <span class="service-card__tag">Митниця і склад</span>
+            </div>
+            <h3>Митне оформлення та крос-докінг</h3>
+            <p>Брокерський відділ і власні термінали для перевантаження та зберігання.</p>
+            <ul>
+              <li>Підбір кодів УКТЗЕД</li>
+              <li>Оформлення EX-1, T1, декларацій</li>
+              <li>Перевантаження та зберігання на терміналах</li>
+            </ul>
+            <div class="service-card__foot">
+              <span class="service-card__meta">Випуск декларації за 4 години</span>
+              <a href="contacts.html" class="link-arrow">Обговорити <span data-icon="arrow" data-size="16"></span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="app.js"></script>
+</body>
+</html>

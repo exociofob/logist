@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VECTRA LOGISTICS — Международные грузоперевозки и таможенное оформление</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__badge">VL</span>
+        <div class="logo__text">
+          <strong>VECTRA LOGISTICS</strong>
+          <span>Международная логистика и ВЭД</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="mainNav">
+        <a href="#services">Услуги</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#fleet">Автопарк</a>
+        <a href="#process">Этапы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn btn--outline btn--sm" id="openTrackingBtn">
+          <span class="dot-live"></span> Отследить груз
+        </button>
+        <a href="tel:+380487004512" class="header__phone">+38 (048) 700-45-12</a>
+        <div class="header__messengers">
+          <a href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram" title="Написать в Telegram">TG</a>
+          <a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp" title="Написать в WhatsApp">WA</a>
+        </div>
+        <a href="#calculator" class="btn btn--primary btn--sm">Рассчитать</a>
+        <button class="burger" id="burgerBtn" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <div class="hero__tag">Работаем с НДС • Ответственность застрахована на €250 000</div>
+        <h1>Доставка сборных и генеральных грузов из Европы и Китая под ключ от 7 дней</h1>
+        <p class="hero__subtitle">
+          Берем на себя маршрут, консолидацию на европейских складах, таможенную очистку и доставку до двери вашего склада с полным пакетом закрывающих документов.
+        </p>
+
+        <ul class="hero__benefits">
+          <li><strong>Собственный автопарк:</strong> 48 еврофур тентов и рефрижераторов стандарта Евро-6</li>
+          <li><strong>Страхование «от всех рисков»:</strong> полис CMR и дополнительное покрытие груза</li>
+          <li><strong>Персональный логист 24/7:</strong> ежедневный отчет о геолокации в Telegram</li>
+          <li><strong>Прозрачная работа с НДС:</strong> фиксируем ставку в договоре без скрытых доплат</li>
+        </ul>
+
+        <div class="hero__cta-row">
+          <a href="https://t.me/" target="_blank" rel="noopener" class="btn btn--ghost">Написать логисту в Telegram</a>
+          <span class="hero__sla">Среднее время ответа в рабочее время — 4 минуты</span>
+        </div>
+      </div>
+
+      <!-- EXPRESS FORM -->
+      <div class="hero-card">
+        <h3>Экспресс-расчет за 15 минут</h3>
+        <p class="hero-card__desc">Подберем оптимальный маршрут и 2 варианта ставки</p>
+        <form id="expressForm" class="form">
+          <div class="form__row">
+            <label>Откуда (страна / город)
+              <input type="text" name="from" placeholder="Например: Гамбург, Германия" required />
+            </label>
+          </div>
+          <div class="form__row">
+            <label>Куда (город назначения)
+              <input type="text" name="to" placeholder="Например: Одесса / Киев" required />
+            </label>
+          </div>
+          <div class="form__row form__row--2">
+            <label>Вес (кг)
+              <input type="number" name="weight" placeholder="1200" min="1" required />
+            </label>
+            <label>Объем (м³)
+              <input type="number" name="volume" step="0.1" placeholder="4.5" min="0.1" required />
+            </label>
+          </div>
+          <div class="form__row">
+            <label>Телефон или @Telegram
+              <input type="text" name="contact" placeholder="+38 (0__) ___-__-__ или @username" required />
+            </label>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Получить расчет стоимости</button>
+          <p class="form__note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- METRICS -->
+  <section class="metrics">
+    <div class="container metrics__grid">
+      <div class="metric-item">
+        <span class="metric-item__num">11 лет</span>
+        <span class="metric-item__label">на рынке международной логистики</span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-item__num">48 единиц</span>
+        <span class="metric-item__label">собственного грузового транспорта</span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-item__num">64 000+ т</span>
+        <span class="metric-item__label">грузов перевезено за 2025 год</span>
+      </div>
+      <div class="metric-item">
+        <span class="metric-item__num">98,4%</span>
+        <span class="metric-item__label">доставок строго в согласованный срок (OTD)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2>Услуги и форматы перевозок</h2>
+          <p>Выберите категорию, чтобы посмотреть доступные решения</p>
+        </div>
+        <div class="tabs" id="serviceTabs">
+          <button class="tab active" data-filter="all">Все услуги</button>
+          <button class="tab" data-filter="transport">По транспорту</button>
+          <button class="tab" data-filter="cargo">По типу груза</button>
+          <button class="tab" data-filter="extra">ВЭД и склад</button>
+        </div>
+      </div>
+
+      <div class="services-grid" id="servicesGrid">
+        <article class="service-card" data-category="transport">
+          <span class="service-card__tag">Автоперевозки</span>
+          <h3>Еврофуры 82–120 м³</h3>
+          <p>Регулярные рейсы из Польши, Германии, Италии, стран Балтии и Турции. Тенты, сцепки, меги.</p>
+          <div class="service-card__meta">Срок: от 5 дней • До 22 тонн</div>
+        </article>
+
+        <article class="service-card" data-category="transport">
+          <span class="service-card__tag">Море и Ж/Д</span>
+          <h3>Контейнерные перевозки (FCL / LCL)</h3>
+          <p>Доставка 20' и 40' HC контейнеров из Китая, Индии, США и Кореи через порты Гданьск, Констанца и Одесса.</p>
+          <div class="service-card__meta">Срок: от 28 дней • От 1 паллеты</div>
+        </article>
+
+        <article class="service-card" data-category="transport">
+          <span class="service-card__tag">Авиадоставка</span>
+          <h3>Срочные авиагрузы</h3>
+          <p>Экспресс-доставка электроники, запчастей, образцов и дорогостоящих товаров из любой точки мира.</p>
+          <div class="service-card__meta">Срок: 3–6 дней • От 30 кг</div>
+        </article>
+
+        <article class="service-card" data-category="cargo">
+          <span class="service-card__tag">Сборные грузы</span>
+          <h3>Сборные линии (LTL)</h3>
+          <p>Консолидация малых партий на складах в Варшаве и Вильнюсе с еженедельным выходом машин.</p>
+          <div class="service-card__meta">От 100 кг • Выход каждую пятницу</div>
+        </article>
+
+        <article class="service-card" data-category="cargo">
+          <span class="service-card__tag">Спецрежим</span>
+          <h3>Рефрижераторные и ADR грузы</h3>
+          <p>Поддержание температуры от -25°C до +25°C с термописцами. Перевозка опасных грузов классов 2–9.</p>
+          <div class="service-card__meta">Сертификат ADR • GPS-контроль t°</div>
+        </article>
+
+        <article class="service-card" data-category="extra">
+          <span class="service-card__tag">Таможня и склад</span>
+          <h3>Таможенное оформление и кросс-докинг</h3>
+          <p>Подбор кодов УКТВЭД, оформление EX-1, T1, деклараций, перегрузка и хранение на терминалах.</p>
+          <div class="service-card__meta">Выпуск декларации за 4 часа</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALCULATOR -->
+  <section class="section section--gray" id="calculator">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2>Калькулятор предварительной стоимости</h2>
+          <p>Рассчитайте ориентировочный бюджет перевозки с учетом объемного веса и допуслуг</p>
+        </div>
+      </div>
+
+      <div class="calc-box">
+        <form id="calcForm" class="calc-form">
+          <div class="calc-form__grid">
+            <label>Направление
+              <select id="calcRoute">
+                <option value="eu-ua">Европа → Украина (Авто)</option>
+                <option value="cn-ua-sea">Китай → Украина (Море + Авто)</option>
+                <option value="cn-ua-rail">Китай → Украина (Ж/Д + Авто)</option>
+                <option value="tr-ua">Турция → Украина (Авто / Паром)</option>
+                <option value="world-air">Мир → Украина (Авиа экспресс)</option>
+              </select>
+            </label>
+
+            <label>Формат загрузки
+              <select id="calcType">
+                <option value="ltl">Сборный груз (LTL / LCL)</option>
+                <option value="ftl">Отдельная фура / Контейнер (FTL / FCL)</option>
+                <option value="ref">Рефрижератор / Температурный режим</option>
+              </select>
+            </label>
+
+            <label>Фактический вес (кг)
+              <input type="number" id="calcWeight" value="1500" min="10" max="100000" required />
+            </label>
+
+            <label>Объем груза (м³)
+              <input type="number" id="calcVolume" value="6" step="0.1" min="0.1" max="500" required />
+            </label>
+          </div>
+
+          <div class="calc-options">
+            <label class="checkbox">
+              <input type="checkbox" id="calcCustoms" checked />
+              <span>Таможенное оформление под ключ</span>
+            </label>
+            <label class="checkbox">
+              <input type="checkbox" id="calcInsurance" checked />
+              <span>Дополнительное страхование груза</span>
+            </label>
+          </div>
+
+          <div class="calc-contact-row">
+            <input type="text" id="calcContact" placeholder="Ваш телефон или @Telegram для фиксации ставки" required />
+            <button type="submit" class="btn btn--primary">Зафиксировать расчет</button>
+          </div>
+        </form>
+
+        <div class="calc-result">
+          <span class="calc-result__badge">Предварительный расчет</span>
+          <div class="calc-result__price" id="calcPrice">€1 180</div>
+          <p class="calc-result__time" id="calcTime">Ориентировочный срок: 7–9 дней</p>
+          <ul class="calc-result__details">
+            <li>Расчетный оплачиваемый вес: <strong id="calcChargeable">1 980 кг</strong></li>
+            <li>Таможня и брокерские услуги: <strong id="calcCustomsText">Включены</strong></li>
+            <li>Страхование груза: <strong id="calcInsText">Включено</strong></li>
+          </ul>
+          <p class="calc-result__hint">Итоговая ставка зависит от точного адреса погрузки и кода ТН ВЭД.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section class="section" id="cases">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2>Выполненные кейсы</h2>
+          <p>Реальные задачи, с которыми к нам приходят производственные и торговые компании</p>
+        </div>
+      </div>
+
+      <div class="cases-grid">
+        <article class="case-card">
+          <div class="case-card__top">
+            <span class="case-card__industry">Промышленное оборудование</span>
+            <span class="case-card__route">Штутгарт → Киев</span>
+          </div>
+          <h3>Доставка производственной линии весом 38 тонн двумя тралами</h3>
+          <p>Оформили спецразрешения на негабарит в 3 странах, организовали погрузку краном и таможенную очистку одним кодом оборудования.</p>
+          <div class="case-card__stats">
+            <div><span>Срок</span><strong>11 дней</strong></div>
+            <div><span>Вес</span><strong>38 400 кг</strong></div>
+            <div><span>Экономия</span><strong>€3 200 на пошлине</strong></div>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-card__top">
+            <span class="case-card__industry">FMCG и продукты</span>
+            <span class="case-card__route">Валенсия → Одесса</span>
+          </div>
+          <h3>Регулярные поставки охлажденной продукции при +2°C</h3>
+          <p>Выделили 4 рефрижератора с онлайн-контролем температуры. Прохождение границы по зеленому коридору без простоев.</p>
+          <div class="case-card__stats">
+            <div><span>Срок</span><strong>6 дней</strong></div>
+            <div><span>Рейсов</span><strong>24 в квартал</strong></div>
+            <div><span>Брак</span><strong>0%</strong></div>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-card__top">
+            <span class="case-card__industry">E-commerce и ритейл</span>
+            <span class="case-card__route">Нинбо → Гданьск → Львов</span>
+          </div>
+          <h3>Мультимодальная доставка 40' HC контейнера с электроникой</h3>
+          <p>Забрали товар у 3 поставщиков в Китае, консолидировали в Нинбо, перегрузили в авто в порту Гданьска и привезли на склад клиента.</p>
+          <div class="case-card__stats">
+            <div><span>Срок</span><strong>34 дня</strong></div>
+            <div><span>Объем</span><strong>64 м³</strong></div>
+            <div><span>Статус</span><strong>Точно в срок</strong></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLEET -->
+  <section class="section section--gray" id="fleet">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2>Собственный автопарк и склады</h2>
+          <p>Работаем без цепочки посредников — вся техника в собственности и на спутниковом мониторинге</p>
+        </div>
+      </div>
+
+      <div class="fleet-grid">
+        <div class="fleet-card">
+          <div class="fleet-card__header">
+            <h3>Евротент 92 м³ (Евро-6)</h3>
+            <span>32 машины</span>
+          </div>
+          <p>Все виды загрузок: верхняя, боковая, задняя. Подходит для паллетных и промышленных грузов.</p>
+          <ul class="specs">
+            <li><span>Грузоподъемность:</span><strong>до 22 000 кг</strong></li>
+            <li><span>Габариты (Д×Ш×В):</span><strong>13.6 × 2.48 × 2.75 м</strong></li>
+            <li><span>Вместимость:</span><strong>33 европаллеты</strong></li>
+          </ul>
+        </div>
+
+        <div class="fleet-card">
+          <div class="fleet-card__header">
+            <h3>Рефрижератор 86 м³</h3>
+            <span>10 машин</span>
+          </div>
+          <p>Установки Thermo King с терморегистраторами. Санитарные паспорта и допуск к перевозке фармы и продуктов.</p>
+          <ul class="specs">
+            <li><span>Температурный режим:</span><strong>от -25°C до +25°C</strong></li>
+            <li><span>Габариты (Д×Ш×В):</span><strong>13.4 × 2.46 × 2.65 м</strong></li>
+            <li><span>Вместимость:</span><strong>33 европаллеты</strong></li>
+          </ul>
+        </div>
+
+        <div class="fleet-card">
+          <div class="fleet-card__header">
+            <h3>Автопоезд (Сцепка) 120 м³</h3>
+            <span>6 машин</span>
+          </div>
+          <p>Для объемных и легких грузов: утеплители, упаковка, мебель, текстиль, автокомпоненты.</p>
+          <ul class="specs">
+            <li><span>Грузоподъемность:</span><strong>до 20 000 кг</strong></li>
+            <li><span>Габариты (Д×Ш×В):</span><strong>7.7 + 7.7 × 2.48 × 3.0 м</strong></li>
+            <li><span>Вместимость:</span><strong>38 европаллет</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section" id="process">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2>Как выстроена работа</h2>
+          <p>Понятный процесс от первого запроса до закрывающих бухгалтерских документов</p>
+        </div>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step">
+          <span class="step__num">01</span>
+          <h3>Заявка и расчет</h3>
+          <p>За 15 минут просчитываем 2–3 варианта маршрута и фиксируем итоговую стоимость.</p>
+        </div>
+        <div class="step">
+          <span class="step__num">02</span>
+          <h3>Договор и подача</h3>
+          <p>Подписываем заявку по ЭДО, проверяем инвойсы и подаем транспорт под погрузку.</p>
+        </div>
+        <div class="step">
+          <span class="step__num">03</span>
+          <h3>Трекинг в пути</h3>
+          <p>Вы видите статус груза на сайте и получаете ежедневные сводки от логиста в мессенджер.</p>
+        </div>
+        <div class="step">
+          <span class="step__num">04</span>
+          <h3>Таможня и выгрузка</h3>
+          <p>Проводим таможенную очистку, доставляем до двери и передаем полный пакет документов.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contacts">
+    <div class="container footer__grid">
+      <div>
+        <a href="#" class="logo logo--light">
+          <span class="logo__badge">VL</span>
+          <div class="logo__text">
+            <strong>VECTRA LOGISTICS</strong>
+            <span>Международная логистика и ВЭД</span>
+          </div>
+        </a>
+        <p class="footer__about">
+          Международный логистический оператор. Собственный автопарк, консолидационные склады в ЕС и таможенно-брокерский отдел.
+        </p>
+      </div>
+
+      <div>
+        <h4>Отделы и контакты</h4>
+        <ul class="footer__list">
+          <li>Отдел продаж: <a href="tel:+380487004512">+38 (048) 700-45-12</a></li>
+          <li>Диспетчерская 24/7: <a href="tel:+380675551980">+38 (067) 555-19-80</a></li>
+          <li>Email: <a href="mailto:sales@vectra-logistics.example">sales@vectra-logistics.example</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Офис и терминал</h4>
+        <ul class="footer__list">
+          <li>Офис: г. Одесса, ул. Приморская, 42, БЦ «Портовый»</li>
+          <li>Склад ЕС: Польша, г. Прушкув (Варшава), терминал А4</li>
+          <li>График работы: Пн–Пт 09:00–19:00, диспетчеры 24/7</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 ООО «ВЕКТРА ЛОГИСТИКС». Все права защищены.</span>
+      <span>Лицензия на международные перевозки • CMR-страхование</span>
+    </div>
+  </footer>
+
+  <!-- TRACKING MODAL -->
+  <div class="modal" id="trackingModal" aria-hidden="true">
+    <div class="modal__backdrop" id="closeTrackingBackdrop"></div>
+    <div class="modal__dialog">
+      <button class="modal__close" id="closeTrackingBtn" aria-label="Закрыть">&times;</button>
+      <h3>Отслеживание груза по накладной</h3>
+      <p class="modal__desc">Введите номер накладной (для теста попробуйте <code>TRK-8842</code> или <code>TRK-1095</code>)</p>
+
+      <form id="trackingForm" class="tracking-form">
+        <input type="text" id="trackingInput" placeholder="Например: TRK-8842" value="TRK-8842" required />
+        <button type="submit" class="btn btn--primary">Найти</button>
+      </form>
+
+      <div id="trackingResult" class="tracking-result"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

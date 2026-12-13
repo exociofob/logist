@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Калькулятор вартості перевезення — VECTRA LOGISTICS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="calculator">
+  <div id="site-header"></div>
+  <script src="i18n.js"></script>
+  <script src="layout.js"></script>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div>
+          <nav class="breadcrumbs" aria-label="Навігація"><a href="index.html">Головна</a> / <span>Калькулятор</span></nav>
+          <h1>Калькулятор попередньої вартості</h1>
+          <p>Розрахуйте орієнтовний бюджет перевезення з урахуванням об’ємної ваги та додаткових послуг.</p>
+        </div>
+        <div class="page-hero__icon"><span data-icon="calculator" data-size="56"></span></div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="calc-box">
+          <form id="calcForm" class="calc-form">
+            <div class="calc-form__grid">
+              <label>Напрямок
+                <select id="calcRoute">
+                  <option value="eu-ua">Європа → Україна (Авто)</option>
+                  <option value="cn-ua-sea">Китай → Україна (Море + Авто)</option>
+                  <option value="cn-ua-rail">Китай → Україна (Залізниця + Авто)</option>
+                  <option value="tr-ua">Туреччина → Україна (Авто / Пором)</option>
+                  <option value="world-air">Світ → Україна (Авіа експрес)</option>
+                </select>
+              </label>
+
+              <label>Формат завантаження
+                <select id="calcType">
+                  <option value="ltl">Збірний вантаж (LTL / LCL)</option>
+                  <option value="ftl">Окрема фура / Контейнер (FTL / FCL)</option>
+                  <option value="ref">Рефрижератор / Температурний режим</option>
+                </select>
+              </label>
+
+              <label>Фактична вага (кг)
+                <input type="number" id="calcWeight" value="1500" min="10" max="100000" required />
+              </label>
+
+              <label>Об’єм вантажу (м³)
+                <input type="number" id="calcVolume" value="6" step="0.1" min="0.1" max="500" required />
+              </label>
+            </div>
+
+            <div class="calc-options">
+              <label class="checkbox">
+                <input type="checkbox" id="calcCustoms" checked />
+                <span>Митне оформлення під ключ</span>
+              </label>
+              <label class="checkbox">
+                <input type="checkbox" id="calcInsurance" checked />
+                <span>Додаткове страхування вантажу</span>
+              </label>
+            </div>
+
+            <div class="calc-contact-row">
+              <input type="text" id="calcContact" maxlength="100" autocomplete="tel" placeholder="Ваш телефон або @Telegram для фіксації ставки" required />
+              <button type="submit" class="btn btn--primary">Зафіксувати розрахунок</button>
+            </div>
+          </form>
+
+          <div class="calc-result">
+            <div>
+              <span class="calc-result__badge">Попередній розрахунок</span>
+              <div class="calc-result__price" id="calcPrice">€1 180</div>
+              <p class="calc-result__time" id="calcTime">Орієнтовний строк: 7–9 днів</p>
+            </div>
+            <ul class="calc-result__details">
+              <li>Оплачувана вага <strong id="calcChargeable">1 980 кг</strong></li>
+              <li>Митниця і брокер <strong id="calcCustomsText">Включено</strong></li>
+              <li>Страхування вантажу <strong id="calcInsText">Включено</strong></li>
+            </ul>
+            <p class="calc-result__hint">Підсумкова ставка залежить від точної адреси завантаження та коду УКТЗЕД.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Що впливає на вартість</h2>
+            <p>Коротко про те, як ми рахуємо ставку</p>
+          </div>
+        </div>
+        <div class="info-grid">
+          <div class="info-card reveal">
+            <span class="icon-box"><span data-icon="box"></span></span>
+            <div>
+              <h3>Об’ємна вага</h3>
+              <p>1 м³ = 330 кг. Оплачується більше з двох значень — фактична або об’ємна вага.</p>
+            </div>
+          </div>
+          <div class="info-card reveal">
+            <span class="icon-box"><span data-icon="route"></span></span>
+            <div>
+              <h3>Маршрут і формат</h3>
+              <p>Окрема машина дорожча за збірний вантаж, температурний режим — ще +35% до ставки.</p>
+            </div>
+          </div>
+          <div class="info-card reveal">
+            <span class="icon-box"><span data-icon="shield"></span></span>
+            <div>
+              <h3>Дод. послуги</h3>
+              <p>Митне оформлення — €160, розширене страхування — 4% від вартості перевезення.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="app.js"></script>
+</body>
+</html>

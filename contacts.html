@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакти — VECTRA LOGISTICS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="contacts">
+  <div id="site-header"></div>
+  <script src="i18n.js"></script>
+  <script src="layout.js"></script>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div>
+          <nav class="breadcrumbs" aria-label="Навігація"><a href="index.html">Головна</a> / <span>Контакти</span></nav>
+          <h1>Відділи та контакти</h1>
+          <p>Відповідаємо в середньому за 4 хвилини в робочий час. Диспетчерська на зв’язку цілодобово.</p>
+        </div>
+        <div class="page-hero__icon"><span data-icon="pin" data-size="56"></span></div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container contacts-layout">
+        <div class="contact-cards">
+          <div class="contact-card reveal">
+            <span class="icon-box"><span data-icon="phone"></span></span>
+            <h3>Відділ продажу</h3>
+            <a href="tel:+380487004512">+38 (048) 700-45-12</a>
+            <small>Пн–Пт 09:00–19:00</small>
+          </div>
+          <div class="contact-card reveal">
+            <span class="icon-box"><span data-icon="clock"></span></span>
+            <h3>Диспетчерська 24/7</h3>
+            <a href="tel:+380675551980">+38 (067) 555-19-80</a>
+            <small>Цілодобово, без вихідних</small>
+          </div>
+          <div class="contact-card contact-card--wide reveal">
+            <span class="icon-box"><span data-icon="mail"></span></span>
+            <h3>Email</h3>
+            <a href="mailto:sales@vectra-logistics.example">sales@vectra-logistics.example</a>
+          </div>
+          <div class="contact-card reveal">
+            <span class="icon-box"><span data-icon="pin"></span></span>
+            <h3>Офіс</h3>
+            <strong>м. Одеса, вул. Приморська, 42</strong>
+            <small>БЦ «Портовий»</small>
+          </div>
+          <div class="contact-card reveal">
+            <span class="icon-box"><span data-icon="warehouse"></span></span>
+            <h3>Склад ЄС</h3>
+            <strong>Прушкув (Варшава)</strong>
+            <small>Термінал А4, Польща</small>
+          </div>
+          <div class="contact-card contact-card--wide reveal">
+            <h3>Месенджери</h3>
+            <div class="messenger-row">
+              <a href="https://t.me/" target="_blank" rel="noopener" class="btn btn--primary btn--sm"><span data-icon="send" data-size="16"></span> Telegram</a>
+              <a href="https://wa.me/" target="_blank" rel="noopener" class="btn btn--outline btn--sm">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2>Залишити заявку</h2>
+          <p>Опишіть задачу — логіст передзвонить і запропонує 2 варіанти маршруту.</p>
+          <form class="form" data-lead="Повідомлення надіслано! Логіст зв’яжеться з вами протягом 15 хвилин." data-lead-source="contacts">
+            <div class="form__row--2">
+              <label>Ім’я
+                <input type="text" name="name" maxlength="100" autocomplete="name" placeholder="Як до вас звертатися" required />
+              </label>
+              <label>Компанія
+                <input type="text" name="company" maxlength="150" autocomplete="organization" placeholder="Необов’язково" />
+              </label>
+            </div>
+            <label>Телефон або @Telegram
+              <input type="text" name="contact" maxlength="100" autocomplete="tel" placeholder="+38 (0__) ___-__-__ або @username" required />
+            </label>
+            <label>Що потрібно перевезти
+              <textarea name="message" maxlength="3000" placeholder="Маршрут, тип вантажу, вага та об’єм, бажані строки"></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary btn--full">Відправити заявку</button>
+            <p class="form__note">Натискаючи кнопку, ви погоджуєтеся з політикою конфіденційності</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="app.js"></script>
+</body>
+</html>

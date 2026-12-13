@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VECTRA LOGISTICS — Міжнародні вантажоперевезення та митне оформлення</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+  <script src="i18n.js"></script>
+  <script src="layout.js"></script>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="chip"><span data-icon="shield" data-size="15"></span> Працюємо з ПДВ • Відповідальність застрахована на €250 000</div>
+          <h1>Доставка збірних і генеральних вантажів з Європи та Китаю <em>під ключ від 7 днів</em></h1>
+          <p class="hero__subtitle">
+            Беремо на себе маршрут, консолідацію на європейських складах, митне очищення та доставку до дверей вашого складу з повним пакетом закривальних документів.
+          </p>
+
+          <ul class="hero__benefits">
+            <li><span data-icon="truck" data-size="18"></span><div><strong>Власний автопарк</strong>48 єврофур і рефрижераторів Євро-6</div></li>
+            <li><span data-icon="shield" data-size="18"></span><div><strong>Страхування «від усіх ризиків»</strong>Поліс CMR і дод. покриття вантажу</div></li>
+            <li><span data-icon="clock" data-size="18"></span><div><strong>Персональний логіст 24/7</strong>Щоденний звіт про геолокацію</div></li>
+            <li><span data-icon="doc" data-size="18"></span><div><strong>Прозора робота з ПДВ</strong>Ставка фіксується в договорі</div></li>
+          </ul>
+
+          <div class="hero__cta-row">
+            <a href="https://t.me/" target="_blank" rel="noopener" class="btn btn--ghost"><span data-icon="send" data-size="18"></span> Написати логісту в Telegram</a>
+            <span class="hero__sla">Середній час відповіді — 4 хвилини</span>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h3>Експрес-розрахунок за 15 хвилин</h3>
+          <p class="hero-card__desc">Підберемо оптимальний маршрут і 2 варіанти ставки</p>
+          <form class="form" data-lead="Заявку прийнято! Логіст зв’яжеться з вами протягом 15 хвилин." data-lead-source="express">
+            <label>Звідки (країна / місто)
+              <input type="text" name="from_place" maxlength="150" placeholder="Наприклад: Гамбург, Німеччина" required />
+            </label>
+            <label>Куди (місто призначення)
+              <input type="text" name="to_place" maxlength="150" placeholder="Наприклад: Одеса / Київ" required />
+            </label>
+            <div class="form__row--2">
+              <label>Вага (кг)
+                <input type="number" name="weight_kg" placeholder="1200" min="1" max="100000" step="any" required />
+              </label>
+              <label>Об’єм (м³)
+                <input type="number" name="volume_m3" step="0.1" placeholder="4.5" min="0.1" max="1000" required />
+              </label>
+            </div>
+            <label>Телефон або @Telegram
+              <input type="text" name="contact" maxlength="100" autocomplete="tel" placeholder="+38 (0__) ___-__-__ або @username" required />
+            </label>
+            <button type="submit" class="btn btn--primary btn--full">Отримати розрахунок вартості</button>
+            <p class="form__note">Натискаючи кнопку, ви погоджуєтеся з політикою конфіденційності</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- METRICS -->
+    <section class="metrics">
+      <div class="container">
+        <div class="metrics__grid">
+          <div class="metric-item"><span class="metric-item__num">11 років</span><span class="metric-item__label">на ринку міжнародної логістики</span></div>
+          <div class="metric-item"><span class="metric-item__num">48 одиниць</span><span class="metric-item__label">власного вантажного транспорту</span></div>
+          <div class="metric-item"><span class="metric-item__num">64 000+ т</span><span class="metric-item__label">вантажів перевезено за 2025 рік</span></div>
+          <div class="metric-item"><span class="metric-item__num">98,4%</span><span class="metric-item__label">доставок точно в строк (OTD)</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛЫ -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Навігація</span>
+            <h2>Усе про роботу з нами</h2>
+            <p>Кожен розділ — на окремій сторінці. Оберіть, що хочете дізнатися.</p>
+          </div>
+        </div>
+
+        <div class="tiles">
+          <a href="services.html" class="tile reveal">
+            <span class="icon-box"><span data-icon="layers"></span></span>
+            <h3>Послуги</h3>
+            <p>Авто, море, залізниця та авіа, збірні лінії, рефрижератори, ADR і митне оформлення.</p>
+            <span class="tile__more">Дивитися послуги <span data-icon="arrow" data-size="16"></span></span>
+          </a>
+          <a href="calculator.html" class="tile reveal">
+            <span class="icon-box"><span data-icon="calculator"></span></span>
+            <h3>Калькулятор</h3>
+            <p>Орієнтовна вартість перевезення з урахуванням об’ємної ваги, митниці та страхування.</p>
+            <span class="tile__more">Розрахувати <span data-icon="arrow" data-size="16"></span></span>
+          </a>
+          <a href="cases.html" class="tile reveal">
+            <span class="icon-box"><span data-icon="briefcase"></span></span>
+            <h3>Кейси</h3>
+            <p>Негабарит з Німеччини, охолоджена продукція з Іспанії, мультимодальні контейнери з Китаю.</p>
+            <span class="tile__more">Читати кейси <span data-icon="arrow" data-size="16"></span></span>
+          </a>
+          <a href="fleet.html" class="tile reveal">
+            <span class="icon-box"><span data-icon="truck"></span></span>
+            <h3>Автопарк</h3>
+            <p>Тенти 92 м³, рефрижератори та зчіпки 120 м³ — уся техніка власна та під GPS.</p>
+            <span class="tile__more">Дивитися техніку <span data-icon="arrow" data-size="16"></span></span>
+          </a>
+          <a href="process.html" class="tile reveal">
+            <span class="icon-box"><span data-icon="route"></span></span>
+            <h3>Етапи роботи</h3>
+            <p>Від заявки та розрахунку до розвантаження і повного пакета закривальних документів.</p>
+            <span class="tile__more">Як ми працюємо <span data-icon="arrow" data-size="16"></span></span>
+          </a>
+          <a href="contacts.html" class="tile reveal">
+            <span class="icon-box"><span data-icon="pin"></span></span>
+            <h3>Контакти</h3>
+            <p>Офіс в Одесі, термінал під Варшавою, диспетчерська 24/7 та месенджери.</p>
+            <span class="tile__more">Зв’язатися <span data-icon="arrow" data-size="16"></span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- НАМ ДОВІРЯЮТЬ
+         ЗАГЛУШКА: назви компаній вигадані. Перед запуском замініть на логотипи реальних клієнтів
+         (лише з їхньої письмової згоди), напр. <img src="img/clients/name.svg" alt="Назва">. -->
+    <section class="section section--soft section--logos">
+      <div class="container">
+        <p class="logos__title">Нам довіряють виробники, дистриб’ютори та e-commerce</p>
+        <ul class="logos" aria-label="Клієнти та партнери">
+          <li class="logos__item"><span data-icon="box" data-size="22"></span><span>AGRO<b>LINE</b></span></li>
+          <li class="logos__item"><span data-icon="layers" data-size="22"></span><span>Metal<b>Pro</b></span></li>
+          <li class="logos__item"><span data-icon="snow" data-size="22"></span><span>FRESH<b>WAY</b></span></li>
+          <li class="logos__item"><span data-icon="warehouse" data-size="22"></span><span>Буд<b>Маркет</b></span></li>
+          <li class="logos__item"><span data-icon="plane" data-size="22"></span><span>Tech<b>Store</b></span></li>
+          <li class="logos__item"><span data-icon="ship" data-size="22"></span><span>NORD<b>TRADE</b></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ВІДГУКИ
+         ЗАГЛУШКА: відгуки-зразки. Перед запуском замініть на реальні відгуки клієнтів
+         (ім’я, посада, компанія, фото — за згодою) або видаліть блок. -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Відгуки</span>
+            <h2>Що кажуть клієнти</h2>
+            <p>Компанії, які возять з нами регулярно — від збірних палет до контейнерів з Китаю.</p>
+          </div>
+          <div class="rating-badge">
+            <span class="rating-badge__num">4,9</span>
+            <span>
+              <span class="stars" aria-label="Оцінка 4,9 з 5"><span data-icon="star" data-size="16"></span><span data-icon="star" data-size="16"></span><span data-icon="star" data-size="16"></span><span data-icon="star" data-size="16"></span><span data-icon="star" data-size="16"></span></span>
+              <small>середня оцінка клієнтів</small>
+            </span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <figure class="review-card reveal">
+            <span class="review-card__quote" data-icon="quote" data-size="28"></span>
+            <blockquote>Возимо обладнання з Німеччини вже третій рік. Ставка фіксується в договорі й не змінюється в дорозі, а логіст сам пише, де машина. Жодного разу не довелося шукати вантаж.</blockquote>
+            <figcaption class="review-card__author">
+              <span class="avatar">ОК</span>
+              <span><strong>Олександр К.</strong><small>Директор із закупівель, MetalPro</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card reveal">
+            <span class="review-card__quote" data-icon="quote" data-size="28"></span>
+            <blockquote>Нам важлива температура: рефрижератори з онлайн-контролем, звіти після кожного рейсу. За рік — нуль претензій від мережі щодо холодового ланцюга.</blockquote>
+            <figcaption class="review-card__author">
+              <span class="avatar">ІМ</span>
+              <span><strong>Ірина М.</strong><small>Керівник логістики, FreshWay</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card reveal">
+            <span class="review-card__quote" data-icon="quote" data-size="28"></span>
+            <blockquote>Консолідували товар від трьох постачальників у Китаї та розмитнили одним пакетом. Порахували швидше, ніж інші перевізники, і привезли на день раніше обіцяного.</blockquote>
+            <figcaption class="review-card__author">
+              <span class="avatar">ДС</span>
+              <span><strong>Дмитро С.</strong><small>Засновник, TechStore</small></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="app.js"></script>
+</body>
+</html>
