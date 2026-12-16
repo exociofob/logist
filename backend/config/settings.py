@@ -6,6 +6,7 @@
 """
 import os
 from pathlib import Path
+from urllib.parse import parse_qsl, unquote, urlsplit
 
 from django.core.exceptions import ImproperlyConfigured
 
@@ -58,11 +59,21 @@ if not SECRET_KEY:
     else:
         raise ImproperlyConfigured('Задайте DJANGO_SECRET_KEY в переменных окружения.')
 
-ALLOWED_HOSTS = env_list('DJANGO_ALLOWED_HOSTS', 'localhost,127.0.0.1')
+# Vercel сам задаёт эти переменные; вне Vercel они пустые
+ON_VERCEL = env_bool('VERCEL')
+VERCEL_HOSTS = [
+    host for host in (
+        env('VERCEL_PROJECT_PRODUCTION_URL'), env('VERCEL_BRANCH_URL'), env('VERCEL_URL'),
+    ) if host
+] if ON_VERCEL else []
+
+ALLOWED_HOSTS = env_list('DJANGO_ALLOWED_HOSTS', 'localhost,127.0.0.1') + VERCEL_HOSTS
 CSRF_TRUSTED_ORIGINS = env_list('DJANGO_CSRF_TRUSTED_ORIGINS')
 
 # Публичный адрес сайта: из него строится ссылка на заявку в админке
-SITE_URL = env('SITE_URL', 'http://localhost:8000').rstrip('/')
+SITE_URL = env(
+    'SITE_URL', f'https://{VERCEL_HOSTS[0]}' if VERCEL_HOSTS else 'http://localhost:8000',
+).rstrip('/')
 
 # Отдавать статичный сайт (HTML/CSS/JS из корня проекта) самим Django.
 # Нужно до этапа 2, пока страницы не переведены на шаблоны.
@@ -80,6 +91,7 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
+    'whitenoise.middleware.WhiteNoiseMiddleware',  # стили админки без nginx
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
@@ -107,9 +119,32 @@ TEMPLATES = [
 ]
 
 # --- База ------------------------------------------------------------------
-# Если задан POSTGRES_DB — PostgreSQL, иначе SQLite-файл для разработки.
+# DATABASE_URL (Neon и другие облачные базы) или POSTGRES_DB — PostgreSQL,
+# иначе SQLite-файл для разработки.
 
-if env('POSTGRES_DB'):
+
+def database_from_url(url):
+    parts = urlsplit(url)
+    if parts.scheme not in ('postgres', 'postgresql'):
+        raise ImproperlyConfigured('DATABASE_URL должен начинаться с postgres:// или postgresql://')
+    return {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': unquote(parts.path.lstrip('/')),
+        'USER': unquote(parts.username or ''),
+        'PASSWORD': unquote(parts.password or ''),
+        'HOST': parts.hostname or '',
+        'PORT': str(parts.port or 5432),
+        'OPTIONS': dict(parse_qsl(parts.query)),  # например sslmode=require
+        # Облачные базы дают адрес через пул соединений (PgBouncer):
+        # серверные курсоры с ним не работают, а держать соединение незачем
+        'DISABLE_SERVER_SIDE_CURSORS': True,
+        'CONN_MAX_AGE': 0,
+    }
+
+
+if env('DATABASE_URL'):
+    DATABASES = {'default': database_from_url(env('DATABASE_URL'))}
+elif env('POSTGRES_DB'):
     DATABASES = {
         'default': {
             'ENGINE': 'django.db.backends.postgresql',
@@ -121,6 +156,9 @@ if env('POSTGRES_DB'):
             'CONN_MAX_AGE': 60,
         }
     }
+elif ON_VERCEL:
+    # Диск на Vercel только для чтения: SQLite там теряла бы заявки
+    raise ImproperlyConfigured('Подключите к проекту PostgreSQL: нужна переменная DATABASE_URL.')
 else:
     DATABASES = {
         'default': {
@@ -167,8 +205,10 @@ TIME_ZONE = 'Europe/Kyiv'
 USE_I18N = True
 USE_TZ = True
 
-STATIC_URL = 'static/'
+STATIC_URL = '/static/'
 STATIC_ROOT = BASE_DIR / 'staticfiles'
+# Отдавать статику прямо из пакетов, без шага collectstatic
+WHITENOISE_USE_FINDERS = True
 
 # --- Почта -----------------------------------------------------------------
 
@@ -190,12 +230,13 @@ LEADS_EMAIL_TO = env_list('LEADS_EMAIL_TO')
 LEADS_RATE_LIMIT = env_int('LEADS_RATE_LIMIT', 5)            # заявок с одного IP…
 LEADS_RATE_WINDOW = env_int('LEADS_RATE_WINDOW', 600)        # …за столько секунд
 LEADS_NOTIFY_MAX_ATTEMPTS = env_int('LEADS_NOTIFY_MAX_ATTEMPTS', 10)
-# Отправлять уведомления в том же потоке, что и запрос (для тестов)
-LEADS_NOTIFY_SYNC = env_bool('LEADS_NOTIFY_SYNC', False)
+# Отправлять уведомления в том же потоке, что и запрос (для тестов и Vercel:
+# там процесс замирает сразу после ответа, и фоновый поток не успел бы)
+LEADS_NOTIFY_SYNC = env_bool('LEADS_NOTIFY_SYNC', ON_VERCEL)
 
 # Сколько прокси стоит перед Django (nginx, балансировщик PaaS). 0 — клиент
 # подключается напрямую и X-Forwarded-For игнорируется.
-NUM_PROXIES = env_int('NUM_PROXIES', 0)
+NUM_PROXIES = env_int('NUM_PROXIES', 1 if ON_VERCEL else 0)
 
 # --- Безопасность в продакшене ---------------------------------------------
 

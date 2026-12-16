@@ -76,6 +76,9 @@ function renderHeader() {
     </a>`).join('');
 
   return `
+  <div class="demo-bar" role="note">
+    <div class="container"><strong>Концепт</strong> <span>Демонстраційний сайт: компанія, клієнти, відгуки, кейси та цифри вигадані.</span></div>
+  </div>
   <div class="topbar">
     <div class="container topbar__inner">
       <span class="topbar__note"><span class="dot-live"></span> Диспетчерська 24/7 • Працюємо з ПДВ</span>
@@ -175,4 +178,4 @@ function renderFooter() {
 
 document.getElementById('site-header').outerHTML = renderHeader();
 // Переводим шапку сразу, чтобы не мигал украинский текст при выбранном EN
-document.querySelectorAll('.topbar, .header').forEach((el) => I18N.apply(el));
+document.querySelectorAll('.demo-bar, .topbar, .header').forEach((el) => I18N.apply(el));

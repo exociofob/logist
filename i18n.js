@@ -2,6 +2,8 @@
 // Чтобы добавить перевод: допишите пару ['текст как на странице', 'English text'].
 const I18N_DICT = [
   // Шапка, подвал, модалка
+  ['Концепт', 'Concept'],
+  ['Демонстраційний сайт: компанія, клієнти, відгуки, кейси та цифри вигадані.', 'Demo site: the company, clients, reviews, case studies and figures are fictional.'],
   ['Диспетчерська 24/7 • Працюємо з ПДВ', '24/7 dispatch • VAT invoicing'],
   ['Відстежити вантаж', 'Track shipment'],
   ['Відкрити меню', 'Open menu'],
@@ -210,8 +212,8 @@ const I18N_DICT = [
 
   // Кейсы
   ['Кейси — VECTRA LOGISTICS', 'Case studies — VECTRA LOGISTICS'],
-  ['Виконані кейси', 'Completed projects'],
-  ['Реальні задачі, з якими до нас звертаються виробничі та торгові компанії.', 'Real challenges that manufacturers and trading companies bring to us.'],
+  ['Приклади кейсів', 'Sample case studies'],
+  ['Вигадані перевезення, які показують, як виглядатиме розділ зі справжніми кейсами.', 'Fictional shipments that show how a section with real case studies will look.'],
   ['Штутгарт → Київ', 'Stuttgart → Kyiv'],
   ['Промислове обладнання', 'Industrial equipment'],
   ['Доставка виробничої лінії вагою 38 тонн двома тралами', 'Delivering a 38-tonne production line on two low-loaders'],
@@ -317,14 +319,11 @@ const I18N_DICT = [
   ['Повідомлення надіслано! Логіст зв’яжеться з вами протягом 15 хвилин.', 'Message sent! A logistician will contact you within 15 minutes.'],
 
   // Главная: логотипы и отзывы
-  ['Нам довіряють виробники, дистриб’ютори та e-commerce', 'Trusted by manufacturers, distributors and e-commerce'],
-  ['Клієнти та партнери', 'Clients and partners'],
-  ['Відгуки', 'Reviews'],
-  ['Що кажуть клієнти', 'What our clients say'],
-  ['Компанії, які возять з нами регулярно — від збірних палет до контейнерів з Китаю.', 'Companies that ship with us regularly — from groupage pallets to containers from China.'],
-  ['Оцінка 4,9 з 5', 'Rated 4.9 out of 5'],
-  ['4,9', '4.9'],
-  ['середня оцінка клієнтів', 'average client rating'],
+  ['Приклад блоку з логотипами клієнтів — назви вигадані', 'Sample client logo block — the names are fictional'],
+  ['Приклади логотипів', 'Sample logos'],
+  ['Приклад блоку', 'Sample block'],
+  ['Відгуки клієнтів', 'Client reviews'],
+  ['Імена, компанії та тексти вигадані: вони показують, як виглядатимуть справжні відгуки.', 'The names, companies and texts are fictional: they show how real reviews will look.'],
   ['Возимо обладнання з Німеччини вже третій рік. Ставка фіксується в договорі й не змінюється в дорозі, а логіст сам пише, де машина. Жодного разу не довелося шукати вантаж.', 'We’ve been shipping equipment from Germany for three years now. The rate is fixed in the contract and never changes en route, and the logistician tells us where the truck is without being asked. We have never had to chase a shipment.'],
   ['ОК', 'OK'], ['ІМ', 'IM'], ['ДС', 'DS'], ['АВ', 'AV'], ['ОЛ', 'OL'], ['МГ', 'MH'], ['ТК', 'TK'], // инициалы в аватарах
   ['Олександр К.', 'Oleksandr K.'],
